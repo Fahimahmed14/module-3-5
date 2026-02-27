@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Oceanography Research Dashboard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-slate-100">
+
+<div class="min-h-screen">
+
+    <!-- === NAVBAR ==== -->
+    <nav class="bg-white shadow-md px-8 py-4 flex justify-between items-center">
+        <h1 class="text-2xl font-bold text-blue-700">
+            Research Task Dashboard
+        </h1>
+
+        <div class="flex items-center space-x-6">
+
+            
+            <div class="relative cursor-pointer">
+                <svg xmlns="http://www.w3.org/2000/svg" 
+                     class="h-6 w-6 text-gray-600" 
+                     fill="none" 
+                     viewBox="0 0 24 24" 
+                     stroke="currentColor">
+                    <path stroke-linecap="round" 
+                          stroke-linejoin="round" 
+                          stroke-width="2" 
+                          d="M15 17h5l-1.405-1.405C18.21 14.79 18 13.918 18 13V9a6 6 0 10-12 0v4c0 .918-.21 1.79-.595 2.595L4 17h5m6 0a3 3 0 11-6 0h6z"/>
+                </svg>
+                <span class="absolute -top-2 -right-2 bg-red-500 text-white text-xs px-2 py-0.5 rounded-full">
+                    2
+                </span>
+            </div>
+
+            <
+            <div class="flex items-center space-x-3 cursor-pointer">
+                <div class="w-10 h-10 rounded-full bg-blue-600 text-white flex items-center justify-center font-semibold">
+                    FA
+                </div>
+                <span class="font-medium">Fahim </span>
+            </div>
+
+        </div>
+    </nav>
+
+
+    
+    <div class="p-8 grid grid-cols-1 md:grid-cols-4 gap-6">
+
+        
+        <div class="bg-white p-6 rounded-xl shadow-md">
+            <div class="flex justify-between items-center">
+                <h2 class="text-gray-500 font-medium">Total Surveys</h2>
+                <svg xmlns="http://www.w3.org/2000/svg" 
+                     class="h-6 w-6 text-blue-600" 
+                     fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                     d="M9 5h6m2 0a2 2 0 012 2v12a2 2 0 01-2 2H7a2 2 0 01-2-2V7a2 2 0 012-2m2 0a2 2 0 002-2h2a2 2 0 002 2"/>
+                </svg>
+            </div>
+            <p class="text-3xl font-bold text-blue-700 mt-4">32</p>
+        </div>
+
+
+        
+        <div class="bg-white p-6 rounded-xl shadow-md">
+            <div class="flex justify-between items-center">
+                <h2 class="text-gray-500 font-medium">Completed Expeditions</h2>
+                
+                <svg xmlns="http://www.w3.org/2000/svg" 
+                     class="h-6 w-6 text-green-600" 
+                     fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                     d="M5 13l4 4L19 7"/>
+                </svg>
+            </div>
+            <p class="text-3xl font-bold text-green-600 mt-4">18</p>
+        </div>
+
+
+       
+        <div class="bg-white p-6 rounded-xl shadow-md">
+            <div class="flex justify-between items-center">
+                <h2 class="text-gray-500 font-medium">Ongoing Analysis</h2>
+                
+                <svg xmlns="http://www.w3.org/2000/svg" 
+                     class="h-6 w-6 text-yellow-500" 
+                     fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                     d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                </svg>
+            </div>
+            <p class="text-3xl font-bold text-yellow-500 mt-4">7</p>
+        </div>
+
+
+        
+        <div class="bg-white p-6 rounded-xl shadow-md">
+            <div class="flex justify-between items-center">
+                <h2 class="text-gray-500 font-medium">Today's Field Tasks</h2>
+                
+                <svg xmlns="http://www.w3.org/2000/svg" 
+                     class="h-6 w-6 text-red-500" 
+                     fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                     d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7H3v12a2 2 0 002 2z"/>
+                </svg>
+            </div>
+            <p class="text-3xl font-bold text-red-500 mt-4">4</p>
+        </div>
+
+    </div>
+
+
+    <!-- ========= MAIN CONTENT ======= -->
+    <div class="px-8 pb-10 grid grid-cols-1 lg:grid-cols-2 gap-6">
+
+        <div class="bg-white p-6 rounded-xl shadow-md">
+            <h2 class="text-xl font-semibold mb-6 text-blue-700">
+                 Today's Marine Operations
+            </h2>
+
+            <div class="space-y-4">
+
+                <div class="p-4 border rounded-lg">
+                    <div class="flex justify-between">
+                        <h3 class="font-semibold">CTD Data Collection - Bay of Bengal</h3>
+                        <span class="text-sm text-gray-500">27 Feb 2026</span>
+                    </div>
+                    <span class="mt-3 inline-block px-3 py-1 bg-yellow-100 text-yellow-600 text-sm rounded-full">
+                        In Progress
+                    </span>
+                </div>
+
+                <div class="p-4 border rounded-lg">
+                    <div class="flex justify-between">
+                        <h3 class="font-semibold">Plankton Sampling - Estuary Zone</h3>
+                        <span class="text-sm text-gray-500">27 Feb 2026</span>
+                    </div>
+                    <span class="mt-3 inline-block px-3 py-1 bg-green-100 text-green-600 text-sm rounded-full">
+                        Completed
+                    </span>
+                </div>
+
+            </div>
+        </div>
+
+
+       
+        <div class="bg-white p-6 rounded-xl shadow-md">
+            <h2 class="text-xl font-semibold mb-6 text-blue-700">
+                 All Research Task
+            </h2>
+
+            <div class="space-y-4">
+
+                <div class="p-4 border rounded-lg">
+                    <div class="flex justify-between">
+                        <h3 class="font-semibold">Cyclone Track & SST Correlation Study</h3>
+                        <span class="text-sm text-gray-500">26 Feb 2026</span>
+                    </div>
+
+                    <div class="flex justify-between items-center mt-4">
+                        <div class="flex items-center space-x-3">
+                            <div class="w-8 h-8 rounded-full bg-gray-400 text-white flex items-center justify-center text-sm">
+                                AR
+                            </div>
+                            <span class="text-sm">Assigned Researcher</span>
+                        </div>
+
+                        <span class="px-3 py-1 bg-yellow-100 text-yellow-600 text-sm rounded-full">
+                            Ongoing Analysis
+                        </span>
+                    </div>
+                </div>
+
+
+                <div class="p-4 border rounded-lg">
+                    <div class="flex justify-between">
+                        <h3 class="font-semibold">Seabed Mapping using MBES</h3>
+                        <span class="text-sm text-gray-500">25 Feb 2026</span>
+                    </div>
+
+                    <div class="flex justify-between items-center mt-4">
+                        <div class="flex items-center space-x-3">
+                            <div class="w-8 h-8 rounded-full bg-gray-400 text-white flex items-center justify-center text-sm">
+                                SK
+                            </div>
+                            <span class="text-sm">Assigned Researcher</span>
+                        </div>
+
+                        <span class="px-3 py-1 bg-green-100 text-green-600 text-sm rounded-full">
+                            Completed
+                        </span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
